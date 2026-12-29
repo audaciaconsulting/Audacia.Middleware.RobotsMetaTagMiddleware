@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.7 - 2026-12-29
+
+### Changed
+
+- Updated Microsoft.AspNetCore.Http.Abstractions to version 2.3.15.
+- Updated System.Text.Encodings.Web to version 10.0.16.
+
 ## 1.1.6 - 2026-11-23
 
 ### Changed
